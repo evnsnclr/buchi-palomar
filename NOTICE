@@ -1,0 +1,30 @@
+Büchi’s problem over the integers
+Copyright 2026 Evan Sinclair Smith
+
+The original contributions to this standalone project are licensed under
+the Apache License, Version 2.0. See LICENSE. Third-party materials retain
+their own notices and licences. The historical notice in
+licenses/Original-NOTICE.txt records the terms and credits of the earlier
+collection release. It does not describe the licence of this port.
+
+Proof credit and project direction: Evan Sinclair Smith.
+AI-assisted research, formalization, port and review using OpenAI Codex.
+The eight application files and original account are at
+https://github.com/evnsnclr/solved-conjectures/tree/c64ab884c18767ae70b10332d161be6fb77833ed/results/buchi
+
+Copyright 2026 The Formal Conjectures Authors. Definition and target
+adapted from FormalConjectures/Wikipedia/Buchi.lean. See Challenge.lean,
+Solution.lean and licenses/Apache-FormalConjectures.txt.
+https://github.com/google-deepmind/formal-conjectures/pull/3431
+
+OpenAI, OAI Lean files. See licenses/Apache-OpenAI-Lean.txt.
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI
+The compatibility changes for Lean 4.35 are from Evan Sinclair Smith's
+https://github.com/evnsnclr/erdos-364-strong-palomar/tree/8c47a43a87d111d858c318313872a0d18d05e5b0/OAI
+The vendored sources are unchanged from that adaptation.
+
+PalomarTemplate contributors, scripts/check-lean-sources.py and
+scripts/verify-comparator.sh. See licenses/Apache-PalomarTemplate.txt.
+https://github.com/PalomarRegistry/PalomarTemplate/tree/2891de4c48955af824969a263d31b25e7a9a1406
+Linux driver adapted from the cited Erdős project. Thanks to the Lean,
+Mathlib and independent proof checker contributors.

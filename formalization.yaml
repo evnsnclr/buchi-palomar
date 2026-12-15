@@ -1,0 +1,71 @@
+version: "v0.4"
+project:
+  name: "Büchi’s problem over the integers via rational linear forms"
+  description: >-
+    One positive integer M works for all integers x and a. If (x+n)²+a is
+    an integer square at every natural index n below M, then a is zero.
+    A uniform bound on linear forms over the rationals puts all 27-term
+    examples on one algebraic curve. Translation in a longer block forces
+    its offset into a finite set. Factorization and a shift count finish the proof.
+  authors: ["Evan Sinclair Smith"]
+  responsible_maintainers: ["Evan Sinclair Smith"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11D45", "11J97"]
+sources:
+  - title: "A uniform square test for integral translates"
+    type: "other"
+    authors: ["Evan Sinclair Smith"]
+    id: "https://github.com/evnsnclr/solved-conjectures/blob/c64ab884c18767ae70b10332d161be6fb77833ed/results/buchi/PROOF.md"
+    relationship: "formalizes"
+    note: "Port of the earlier standalone Lean argument. No priority claim."
+  - title: "Powerful values of polynomials and a conjecture of Vojta"
+    type: "paper"
+    authors: ["Hector Pasten"]
+    id: "https://doi.org/10.1016/j.jnt.2013.03.001"
+    relationship: "background"
+    note: "Theorem 2.1 and Corollary 2.2 motivate the 27 marks and translation. Their conditional finiteness input is unnecessary here."
+  - title: "Sharp low-genus geometry at seven inputs, effective Büchi problems, and diagonal equations over subrings of number fields"
+    authors: ["Jack Ryan"]
+    type: "paper"
+    id: "https://github.com/jackryan225/buchi-diagonal-quadratics/blob/d2b0a7e36773d148455f2029e2bbf7c5af41b7c1/paper/buchi-diagonal-quadratics.pdf"
+    relationship: "background"
+    note: "Proposition 3.1 uses translations and dilations over a field. Here translations and integral factorization suffice."
+related_formalizations:
+  - id: "https://github.com/evnsnclr/solved-conjectures/tree/c64ab884c18767ae70b10332d161be6fb77833ed/results/buchi/lean"
+    relationship: "adapts"
+    note: "Eight application files combined into one module."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Wikipedia/Buchi.lean#L31-L44"
+    relationship: "adapts"
+    note: "The Formal Conjectures Authors. Statement PR 3431 by aditya-ramabadran with mo271. The predicate and quantifiers are unchanged."
+  - id: "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean#L23-L25"
+    relationship: "builds-on"
+    note: "The deep input is OpenAI's proved uniformFormsBound."
+  - id: "https://github.com/evnsnclr/erdos-364-strong-palomar/tree/8c47a43a87d111d858c318313872a0d18d05e5b0/OAI"
+    relationship: "builds-on"
+    note: "Reuses 646 source dependencies with eight compatibility edits."
+status:
+  scope: "Only Buchi.buchi_problem. Neither length five nor finiteness at 27 is asserted."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Proof development, formalization, verification, port, exposition and nonauthor agent review."
+  notes: "Evan Sinclair Smith chose the problem, the 27-point intermediate goal, shift count and sources. Codex developed and formalized the rational linear forms argument under his direction."
+fidelity:
+  divergences: "No mathematical divergence. Metadata attributes and imports changed for standalone compilation."
+review:
+  status: "agent-reviewed"
+  notes: "Internal nonauthor Codex review of the original proof and independent statement mapping. No external referee or Palomar acceptance claimed."
+alignment:
+  namespace: "Buchi"
+  statements:
+    - source: "FormalConjectures/Wikipedia/Buchi.lean lines 33–43"
+      lean: "Buchi.buchi_problem"
+      module: "Solution"
+      status: "adapted"
+      note: "A single positive natural length for all signed integer pairs, including zero square values."

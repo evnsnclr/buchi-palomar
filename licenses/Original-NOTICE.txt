@@ -1,0 +1,52 @@
+Erdős 364 strong · A power gap across three powerful numbers
+
+Proof credit: Evan Smith and GPT-6.3 Astra
+Project direction and publication by Evan Smith, https://github.com/evnsnclr
+AI-assisted proof development and verification in Codex. See docs/sources.md
+for the attribution and scope of the checks. This is an unrefereed research
+release with no priority claim.
+
+OpenAI's Lean library
+The directory lean/OAI contains 646 unmodified files from the Lean tree of
+https://github.com/openai/math at 0a7d702ba75db81ba09de7600adeefcd637588c1.
+The deep theorem is LinearForms.uniformFormsBound. See lean/closure.json
+for individual Git blob identifiers and SHA-256 digests.
+License text in lean/LICENSE-OpenAI-Lean (Apache-2.0).
+
+Formal Conjectures
+The full and powerful definitions and formal target are adapted from
+https://github.com/google-deepmind/formal-conjectures at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53. Copyright 2025 The Formal
+Conjectures Authors. See lean/LICENSE-FormalConjectures (Apache-2.0).
+The local application supplies its own proof of the problem. GapReference
+changes the namespace and declares the target as a proposition-valued
+definition. Literal.lean uses a separate proposition-valued definition
+and adds two deliberately different controls for statement comparison.
+No proof placeholder is an input.
+
+Problem and public antecedents
+P. Erdős, Congr. Numer. XVI (1976), p. 31. The public discussion at
+https://lefttosolve.com/p/Erdos364.erdos_364.variants.strong documents
+related reductions. Credit @Alewawa for the square-root approach and
+@0thomas for the finite-ratio reduction, simple-prime equivalence and
+simultaneous approximation example. Credit @0thomas and @lastguru-net
+for the reported triple of span 242. See docs/sources.md.
+
+Proof-checking materials
+The separate offline archive includes the proof terms exported from Lean
+4.34.1 with lean4export 076e8e57707e813375e8f9da8bf989799ace9680 and the
+pinned Lean application. The terms use Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+and its dependencies. See the licenses and manifest in the source archive.
+https://github.com/leanprover/lean4/tree/v4.34.1
+https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612
+https://github.com/leanprover/lean4export/tree/076e8e57707e813375e8f9da8bf989799ace9680
+
+The offline archive also includes Nanoda 0.4.33 source from
+https://github.com/ammkrn/nanoda_lib at 7aa17cf6d5aca6a298db935f5a317076db2d1e25
+under Apache-2.0 and the original 28 Cargo packages from its lock file.
+The archives preserve their source notices and licenses. The unmodified
+r-efi crate offers Apache-2.0 among its licensing options. The Apache-2.0
+text is included in LICENSE-OpenAI-Lean and LICENSE-Mathlib.
+
+Third-party licenses apply to the respective materials. No additional
+license is granted here for the project's original contributions.
