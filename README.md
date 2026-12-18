@@ -45,3 +45,7 @@ alone does not establish a registry verification result.
 Copyright 2026 Evan Sinclair Smith. Original contributions are licensed under
 [Apache 2.0](LICENSE). See [NOTICE](NOTICE) and [third-party licenses](licenses/README.md)
 for upstream credit and terms.
+
+## Submission note
+
+This commit changes only this file. It was made on 18 December 2026 to submit the package to Palomar again, after the submission of 15 December passed verification and review but did not register. The Lean sources and build files are those of commit `5f62131`.
